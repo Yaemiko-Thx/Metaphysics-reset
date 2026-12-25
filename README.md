@@ -60,4 +60,4 @@ Available API names: `coord` / `coordinate`, `coordPCA` / `coordinatePCA` (pocke
 
 ## License
 
-[GPL-3.0](LICENSE)
+[AGPL-3.0](LICENSE)
