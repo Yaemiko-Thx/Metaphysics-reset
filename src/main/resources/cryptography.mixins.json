@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.cryptography.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "cryptography.refmap.json",
+  "mixins": [
+    "ItemPocketComputerMixin",
+    "TileComputerMixin",
+    "TileTurtleMixin",
+    "TurtleMoveCommandMixin"
+  ],
+  "client": [
+    "FixedWidthFontRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
